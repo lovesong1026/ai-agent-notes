@@ -1,0 +1,20 @@
+# macOS and editor metadata
+.DS_Store
+.vscode/
+
+# Generated files and local working artifacts
+**/__pycache__/
+**/*.py[cod]
+**/node_modules/
+**/.env
+# Keep these top-level folders in Git via .gitkeep, but exclude all of their content.
+05_个人项目/*
+!05_个人项目/.gitkeep
+07_CV/*
+!07_CV/.gitkeep
+
+# Cloned open-source projects (kept locally, not included in this notes repository)
+03_Agent开发/开源项目研读/
+08_训练/后训练/shopping-grpo-longhorizon/
+08_训练/后训练/pi-slime-shopsimulator/
+08_训练/后训练/ShopSimulator/
